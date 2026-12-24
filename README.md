@@ -108,6 +108,5 @@ Kubernetes provides service discovery, health checks, rolling deployments and wo
 For the detailed architecture diagram, including service boundaries, infrastructure and communication paths, see the draw.io architecture diagram below.
 
 <p align="center">
- <img width="1077" height="669" alt="截圖 2026-09-20 下午4 21 20" src="https://github.com/user-attachments/assets/fb4e47b6-5b2f-4f19-8e49-ad7f767126bd" />
-
+    <img width="1232" height="842" alt="trading-architecture-k8s drawio" src="https://github.com/user-attachments/assets/f5e864d7-d984-413e-ae44-3e137a757689" />
 </p>
