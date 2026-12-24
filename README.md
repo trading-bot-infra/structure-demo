@@ -71,7 +71,7 @@ This allows the trading strategy to remain independent from exchange-specific AP
 
 Protobuf contracts and lower latency than REST suit synchronous order calls where the strategy needs the execution result immediately.
 
-**Service contract** ([full definition](https://github.com/trading-bot-infra/proto)):
+**Service contract** ([full definition](https://github.com/trading-bot-infra/proto/blob/main/exchange/v1/exchange.proto)):
 
 ```protobuf
 service ExchangeService {
